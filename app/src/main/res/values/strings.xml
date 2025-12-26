@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">demoNo1</string>
+
+    <string name="welcome">Welcome to Robin</string>
+    <string name="full_name">Full Name</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="sign_up">SIGN UP</string>
+    <string name="already_have_account">ALREADY HAVE AN ACCOUNT? SIGN IN</string>
+    <string name="logo_desc">App logo</string>
+</resources>
